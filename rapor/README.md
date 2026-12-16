@@ -1,1 +1,2 @@
-BPR 217 Ödev 4 raporu bu klasörde bulunmaktadır.
+BPR 217 Ödev 4 raporu için bu klasör oluşturuldu.
+
