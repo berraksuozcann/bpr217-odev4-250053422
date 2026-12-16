@@ -29,4 +29,4 @@ public enum Bolum {
         return gorunenAd;
     }
 }
-
+// Poliklinik bölümlerini ve muayene sürelerini tanımlar.
